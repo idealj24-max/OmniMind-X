@@ -19,7 +19,7 @@
             </div>
             <div>
                 <h1 class="font-bold text-base tracking-wider text-white flex items-center gap-2">
-                    OMNIMIND-X <span class="text-[10px] bg-emerald-950 text-emerald-400 px-2 py-0.5 rounded-full border border-emerald-500/30">v4.5 Modular</span>
+                    OMNIMIND-X <span class="text-[10px] bg-emerald-950 text-emerald-400 px-2 py-0.5 rounded-full border border-emerald-500/30">v5.0 Pro</span>
                 </h1>
                 <p class="text-xs text-emerald-400/80 flex items-center gap-1.5">
                     <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span> 
@@ -40,25 +40,25 @@
         </div>
     </header>
 
-    <!-- AGENTS ACTIVE GRID -->
+    <!-- AGENTS SELECTOR BAR -->
     <section class="px-4 py-2 bg-[#111813]/60 border-b border-cyber overflow-x-auto flex space-x-2 no-scrollbar">
-        <div class="agent-badge text-emerald-400 border-emerald-500/20">
-            <i class="fa-solid fa-code"></i> <span>Agent Code</span>
-        </div>
-        <div class="agent-badge text-blue-400 border-blue-500/20">
-            <i class="fa-solid fa-magnifying-glass-chart"></i> <span>Agent Research</span>
-        </div>
-        <div class="agent-badge text-purple-400 border-purple-500/20">
-            <i class="fa-solid fa-wand-magic-sparkles"></i> <span>Agent Architect</span>
-        </div>
-        <div class="agent-badge text-amber-400 border-amber-500/20">
-            <i class="fa-solid fa-bolt"></i> <span>Agent Logic</span>
-        </div>
+        <button onclick="setAgentMode('auto', this)" id="btn_auto" class="agent-badge active-agent text-emerald-400 border-emerald-500/40">
+            <i class="fa-solid fa-brain"></i> <span>Auto (Multi-Agents)</span>
+        </button>
+        <button onclick="setAgentMode('coder', this)" id="btn_coder" class="agent-badge text-gray-400 border-cyber">
+            <i class="fa-solid fa-code"></i> <span>Code Master</span>
+        </button>
+        <button onclick="setAgentMode('architect', this)" id="btn_architect" class="agent-badge text-gray-400 border-cyber">
+            <i class="fa-solid fa-wand-magic-sparkles"></i> <span>Architecte 3D</span>
+        </button>
+        <button onclick="setAgentMode('debug', this)" id="btn_debug" class="agent-badge text-gray-400 border-cyber">
+            <i class="fa-solid fa-bug-slash"></i> <span>Debug & Fix</span>
+        </button>
     </section>
 
     <!-- MAIN CHAT CONTAINER -->
     <main id="chatContainer" class="flex-1 overflow-y-auto chat-scroll p-4 space-y-4 max-w-4xl mx-auto w-full pb-36">
-        <!-- Le contenu est chargé dynamiquement par app.js -->
+        <!-- Chargé dynamiquement -->
     </main>
 
     <!-- INPUT BAR -->
